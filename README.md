@@ -1,8 +1,8 @@
 # The Funniest Gym Excuse
 
-[![Status](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c/status.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c)
-[![Leaderboard](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c/leaderboard.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c)
-[![Reward](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c/reward.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![make.fun · u-ronigrv-the-funniest-gym-excuse-59c7324c](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![rank](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/Humaedi95/funniest-gym-excuse/rank.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![reward](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/Humaedi95/funniest-gym-excuse/reward.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
 
 A [make.fun](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c) entry by
 [@humaedi-ahmad](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c): one line,
